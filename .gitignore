@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+db.sqlite3
+media/
+uploads/
+**/media/
+**/uploads/
+**/db.sqlite3
